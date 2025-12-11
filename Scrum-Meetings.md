@@ -1,1 +1,1 @@
-# Sprint Planning wiki
+# Sprint Planning
