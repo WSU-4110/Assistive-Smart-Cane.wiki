@@ -1,6 +1,6 @@
 # Scrum Meetings
 
-This page summarizes the main Scrum meetings we held during our three sprints for the Assistive Smart Cane project. For each meeting, we followed a simple stand-up format:
+This page summarizes the main Scrum meetings we held during our three sprints for the Assistive Smart Cane project. For each meeting, we addressed:
 
 - What we finished last time
 - What we planned to do next
@@ -40,9 +40,9 @@ This page summarizes the main Scrum meetings we held during our three sprints fo
 - **Blockers:** Need to finalize LED placement on the cane so wires are not in the way.
 
 **Moe**
-- **Did:** Helped document user needs and key app features (detect hazards, give haptic and audio feedback).
-- **Today:** Sketch early dashboard layout ideas for the mobile app.
-- **Blockers:** Needs clarity on the data format that the cane will eventually send.
+- **Did:** Helped document user needs and the high-level flow for the mobile app (login, dashboard, emergency).
+- **Today:** Start outlining how we might use Firebase later for authentication and storing user profiles.
+- **Blockers:** Needs more information on what user data we plan to persist.
 
 **Nathan**
 - **Did:** Read about different Bluetooth options we could use later in the project.
@@ -83,9 +83,9 @@ This page summarizes the main Scrum meetings we held during our three sprints fo
 - **Blockers:** None yet, still using mock devices.
 
 **Moe**
-- **Did:** Listed the fields needed for account creation (name, email, phone, password, emergency contact).
-- **Today:** Implement the signup form with basic validation, including password confirmation.
-- **Blockers:** None.
+- **Did:** Listed the fields needed for account creation (name, email, phone, password, emergency contact, etc.).
+- **Today:** Start wiring the signup flow so it can later be backed by Firebase Authentication.
+- **Blockers:** Needs a clear idea of how we want to structure the auth context.
 
 **Summer**
 - **Did:** Tried wiring and configuring a cheap yellow Bluetooth display/module as the first option for wireless communication.
@@ -99,7 +99,7 @@ This page summarizes the main Scrum meetings we held during our three sprints fo
 **Summer**
 - **Did:** Spent time debugging the cheap Bluetooth module and concluded it is not reliable enough for the project.
 - **Today:** Research alternative modules and start switching over to the HC-05 Bluetooth module instead.
-- **Blockers:** Need to rewire the circuit and update the Arduino sketch to talk to HC-05 instead of the original module.
+- **Blockers:** Need to rewire the circuit and update the Arduino sketch to talk to HC-05.
 
 **Fae**
 - **Did:** Adjusted the Scan screen to better handle different connection states and timeouts.
@@ -107,9 +107,9 @@ This page summarizes the main Scrum meetings we held during our three sprints fo
 - **Blockers:** Waiting on stable HC-05 setup from the hardware side.
 
 **Moe**
-- **Did:** Added emergency contact fields (name and phone) to the signup flow.
-- **Today:** Store the emergency contact data so it can be used when an emergency event is triggered.
-- **Blockers:** None.
+- **Did:** Sketched the Firebase setup (project, API keys, and configuration file) and reviewed how email/password auth works.
+- **Today:** Initialize Firebase in the app and prepare a basic auth service that can be reused by the login and signup screens.
+- **Blockers:** Needs to be careful not to commit secrets to the public repo.
 
 ---
 
@@ -122,10 +122,15 @@ This page summarizes the main Scrum meetings we held during our three sprints fo
 
 **Adam**
 - **Did:** Updated UI spacing and applied the hazard color palette to the dashboard cards.
-- **Today:** Make sure text and icons are legible and look consistent across different screens.
-- **Blockers:** None.
+- **Today:** Begin setting up Jest so we can write basic unit tests for the app logic.
+- **Blockers:** Needs to make sure the Jest configuration works with TypeScript and React Native.
 
-**Nathan and Moe**
+**Moe**
+- **Did:** Set up Firebase in the project and connected the signup flow to Firebase Authentication for creating new users.
+- **Today:** Start building a simple auth context/provider so screens can check whether the user is logged in.
+- **Blockers:** Needs to verify auth flows on a real device to make sure Firebase is reachable.
+
+**Nathan**
 - **Did:** Built the first version of the emergency SMS logic that uses the phone’s messaging app.
 - **Today:** Attach the current GPS location to the SMS body for the emergency contact and run a basic test.
 - **Blockers:** Need to test on a real device because the emulator doesn’t always handle SMS and GPS the same way.
@@ -159,13 +164,13 @@ This page summarizes the main Scrum meetings we held during our three sprints fo
 ### Scrum Meeting 2
 
 **Moe**
-- **Did:** Completed account setup so users can enter personal info, an emergency contact, and a confirmed password.
-- **Today:** Improve validation messages so errors are clear and fields highlight correctly.
-- **Blockers:** None.
+- **Did:** Completed Firebase-backed account setup so users can enter personal info, an emergency contact, and create a verified login.
+- **Today:** Improve validation and error messages from Firebase (for example, weak passwords or existing emails).
+- **Blockers:** Needs to handle and display Firebase error codes cleanly.
 
 **Adam**
 - **Did:** Final touch-ups to the dashboard and detection cards, making hazard states visually distinct.
-- **Today:** Check basic accessibility, including color contrast and font size.
+- **Today:** Implement or refine Jest tests for core logic (for example, basic status manager or helper functions) to make sure behavior is stable.
 - **Blockers:** None.
 
 **Summer and Fae**
