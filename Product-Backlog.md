@@ -1,7 +1,6 @@
 # Product Backlog
 
-This page shows the main user stories for the Assistive Smart Cane project.  
-We started from the FR (functional requirements) and NFR (non-functional requirements) and rewrote them as user stories, then assigned priority and sprint.
+This page shows the main user stories for the Assistive Smart Cane project.
 
 Legend:
 
