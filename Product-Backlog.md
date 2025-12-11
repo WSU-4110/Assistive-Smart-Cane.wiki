@@ -80,15 +80,11 @@ Legend:
 ## How the Backlog Evolved
 
 - **After Sprint 1**  
-  US1–US4 were completed; US18–US20 were partially satisfied through calibration and basic testing done by Summer and Fae.  
-  Connectivity, app, emergency, and process stories remained in the backlog.
+  US1–US4 were completed; US18–US20 were partially satisfied through calibration and basic testing done by Summer and Fae. Connectivity, app, emergency, and process stories remained in the backlog.
 
 - **After Sprint 2**  
-  US5–US7, US10, US12–US14, US17, US22, and US23 moved to “In Progress” or “Done”.  
-  We updated US10 to explicitly use **HC-05** after Summer and Fae decided to replace the original Bluetooth module.  
-  Lower-priority stories (US9, US21) were shifted to Sprint 3/Later.
+  US5–US7, US10, US12–US14, US17, US22, and US23 moved to “In Progress” or “Done”. We updated US10 to explicitly use **HC-05** after Summer and Fae decided to replace the original Bluetooth module. Lower-priority stories (US9, US21) were shifted to Sprint 3/Later.
 
 - **After Sprint 3**  
-  Most high-priority stories (US1–US7, US10–US17, US19–US20, US22–US24) were completed through collaborative work (e.g., Summer + Fae on Bluetooth, Moe + Nathan on GPS/SMS, Adam on UI/tests).  
-  US8 (fine-grained alert control), US9 (full obstacle history view), and US21 (finished enclosure) remained partial or future work.
+  Most high-priority stories (US1–US7, US10–US17, US19–US20, US22–US24) were completed through collaborative work (e.g., Summer + Fae on Bluetooth, Moe + Nathan on GPS/SMS, Adam on UI/tests). US8 (fine-grained alert control), US9 (full obstacle history view), and US21 (finished enclosure) remained partial or future work.
 
